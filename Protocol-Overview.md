@@ -36,6 +36,46 @@ NODE_ID specifies the system that is sending the data from the table below, for 
 | NODE_ES      | 0x0E |
 | NODE_WCS     | 0x0F |
 
+* DATA_TYPE
+
+Data type specifies the format of the output data for the payload, the table below shows the supported formats from the CANAerospace V1.7 specification
+
+| NAME         | VAL  |
+| ------------ | ---- |
+| TYPE_NODATA  | 0x00 |
+| TYPE_ERROR   | 0x01 |
+| TYPE_FLOAT   | 0x02 |
+| TYPE_LONG    | 0x03 |
+| TYPE_ULONG   | 0x04 |
+| TYPE_BLONG   | 0x05 |
+| TYPE_SHORT   | 0x06 |
+| TYPE_USHORT  | 0x07 |
+| TYPE_BSHORT  | 0x08 |
+| TYPE_CHAR    | 0x09 |
+| TYPE_UCHAR   | 0x0A |
+| TYPE_BCHAR   | 0x0B |
+| TYPE_SHORT2  | 0x0C |
+| TYPE_USHORT2 | 0x0D |
+| TYPE_BSHORT2 | 0x0E |
+| TYPE_CHAR4   | 0x0F |
+| TYPE_UCHAR4  | 0x10 |
+| TYPE_BCHAR4  | 0x11 |
+| TYPE_CHAR2   | 0x12 |
+| TYPE_UCHAR2  | 0x13 |
+| TYPE_BCHAR2  | 0x14 |
+| TYPE_MEMID   | 0x15 |
+| TYPE_CHKSUM  | 0x16 |
+| TYPE_ACHAR   | 0x17 |
+| TYPE_ACHAR2  | 0x18 |
+| TYPE_ACHAR4  | 0x19 |
+| TYPE_CHAR3   | 0x1A |
+| TYPE_UCHAR3  | 0x1B |
+| TYPE_BCHAR3  | 0x1C |
+| TYPE_ACHAR3  | 0x1D |
+| TYPE_DOUBLEH | 0x1E |
+| TYPE_DOUBLEL | 0x1F |
+| TYPE_RESVD   | 0x20 |
+| TYPE_UDEF    | 0x64 | 
 
 
 Data Input Protocol Format (DIP) 10 Bytes Data
