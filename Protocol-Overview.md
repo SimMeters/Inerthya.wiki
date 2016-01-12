@@ -17,7 +17,7 @@ Are based on the CANAerospace ID's or use extended ID's and specifies the ID (ad
 
 * NODE_ID
 
-NODE_ID specifies the system that is sending the data from the table below, for example normal flight data like the Indicated Airspeed comes from the ARHS_SYSTEM.
+NODE_ID specifies the system that is sending the data from the table below, for example normal flight data like the Indicated Airspeed comes from the AHRS_SYSTEM.
 
 | NAME         | VAL  |
 | ------------ | ---- |
