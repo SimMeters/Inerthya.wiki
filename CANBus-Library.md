@@ -1,5 +1,3 @@
-# canbus library
-
 This library allows to access to canbus transmit TX and receive RX data
 
 ## include canbus
@@ -9,7 +7,7 @@ Include the canbus library on the project
 * Arguments: none
 * Returns: nothing
 
-```jal
+```pas
 include canbus
 ```
 
@@ -17,7 +15,7 @@ This library in order to work properly need to got some constants from
 atachapters and canaerospace libraries, then we will need to include these
 two libraries as well
 
-```
+```pas
 include atachapters
 include canaerospace
 ```
@@ -30,7 +28,7 @@ Initialize the canbus registers of the MCU
 * Returns: nothing
 
 
-```jal
+```pas
 setup_can_init()
 ```
 
@@ -43,7 +41,7 @@ to eight Canbus SFF ID's
 * Arguments: 16-bit unsigned filter ID included from CANaerospace constant file
 * Returns: nothing
 
-```jal
+```pas
 add_can_rxfilter(id_indicated_airspeed)
 ```
 
@@ -55,10 +53,10 @@ Ends the CANBus configuration for the MCU, it's called just after previous code
 * Arguments: none
 * Returns: nothing
 
-```jal
+```pas
 setup_can_init()
 add_can_rxfilter(id_indicated_airspeed)
 setup_can_end()
 ```
 
-... WIP
+WIP
