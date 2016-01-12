@@ -1,6 +1,6 @@
 Protocol Overview
 
-The protocol is based on 10bytes data chunks for each ouptut and input event.
+The protocol is based on 10-Bytes data chunks LITTLE ENDIAN for each ouptut and input event.
 
 Every data comming from the simulation software is packed on the format specified on the DOP format table below.
 
