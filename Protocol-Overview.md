@@ -93,6 +93,14 @@ Service code is extra payload data and in some case can be used for special func
 | SC7  | 0x07 |
 | SC8  | 0x08 |
 
+* MESSAGE_CODE
+
+MESSAGE_CODE is the number of the sent message and is a counter from 0 to 255 this assign a number for each DOP frame.
+
+* DATA3, DATA2, DATA1, DATA0
+
+DATA3-DATA0 it's the payload itself here we will encode based on the DATA_TYPE the information we will like to send to the CANBus system for example for Indicated Airspeed we will send the value of 123.456789 Knots this will be encoded on IEEE754 format like 0x42 0xF6 0xE9 0xE0.
+
 Data Input Protocol Format (DIP) 10 Bytes Data
 
 | BYTE9    | BYTE8    | BYTE7   | BYTE6     | BYTE5        | BYTE4        | BYTE3 | BYTE2 | BYTE1 | BYTE0 |
