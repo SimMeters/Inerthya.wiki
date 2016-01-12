@@ -1,5 +1,3 @@
-Protocol Overview
-
 The protocol is based on 10-Bytes data chunks LITTLE ENDIAN for each ouptut and input event.
 
 Every data comming from the simulation software is packed on the format specified on the DOP format table below.
@@ -99,7 +97,7 @@ MESSAGE_CODE is the number of the sent message and is a counter from 0 to 255 th
 
 * DATA3, DATA2, DATA1, DATA0
 
-DATA3-DATA0 it's the payload itself here we will encode based on the DATA_TYPE the information we will like to send to the CANBus system for example for Indicated Airspeed we will send the value of 123.456789 Knots this will be encoded on IEEE754 format like 0x42 0xF6 0xE9 0xE0.
+DATA3-DATA0 it's the payload itself here we will encode based on the DATA_TYPE the information we will like to send to the CANBus system for example for Indicated Airspeed we will send the value of 123.456789 m/s this will be encoded on IEEE754 format like 0x42 0xF6 0xE9 0xE0.
 
 Data Input Protocol Format (DIP) 10 Bytes Data
 
