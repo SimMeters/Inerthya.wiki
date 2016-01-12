@@ -77,6 +77,21 @@ Data type specifies the format of the output data for the payload, the table bel
 | TYPE_RESVD   | 0x20 |
 | TYPE_UDEF    | 0x64 | 
 
+* SERVICE_CODE
+
+Service code is extra payload data and in some case can be used for special function for example we can use it to inform the system from the main power status because is packed on each DOP can inform the different system about the status of some common or specific flags. On the table below we show the standard service codes.
+
+| NAME | VAL  |
+| ---- | ---- |
+| SC0  | 0x00 |
+| SC1  | 0x01 |
+| SC2  | 0x02 |
+| SC3  | 0x03 |
+| SC4  | 0x04 |
+| SC5  | 0x05 |
+| SC6  | 0x06 |
+| SC7  | 0x07 |
+| SC8  | 0x08 |
 
 Data Input Protocol Format (DIP) 10 Bytes Data
 
