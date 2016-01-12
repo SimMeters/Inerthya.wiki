@@ -38,7 +38,7 @@ NODE_ID specifies the system that is sending the data from the table below, for 
 
 * DATA_TYPE
 
-Data type specifies the format of the output data for the payload, the table below shows the supported formats from the CANAerospace V1.7 specification
+Data type specifies the format of the output data for the payload, the table below shows the supported formats from the CANAerospace V1.7 specification. The actual implemented and most common used types are TYPE_FLOAT, TYPE_ULONG and TYPE_UCHAR4, for the sample of the Indicated Airspeed we will use TYPE_FLOAT and the payload will be encoded on the IEEE754 format.
 
 | NAME         | VAL  |
 | ------------ | ---- |
