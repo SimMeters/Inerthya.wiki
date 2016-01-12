@@ -105,3 +105,5 @@ Data Input Protocol Format (DIP) 10 Bytes Data
 | -------- | -------- | ------- | --------- | ------------ | ------------ | ----- | ----- | ----- | ----- |
 | CAN_IDH  | CAN_IDL  | NODE_ID | DATA_TYPE | SERVICE_CODE | MESSAGE_CODE | DATA3 | DATA2 | DATA1 | DATA0 |
 
+WIP
+
