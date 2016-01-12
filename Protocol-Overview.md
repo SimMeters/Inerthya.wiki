@@ -1,6 +1,6 @@
 The protocol is based on 10-Bytes data chunks LITTLE ENDIAN for each ouptut and input event.
 
-Every data comming from the simulation software is packed on the format specified on the DOP format table below.
+Every data comming from the simulation software is packed on the format specified on the DOP format table below. For the variables used following the CANAerospace Specification they will be used following the METRIC SYSTEM.
 
 Data Output Protocol Format (DOP) 10 Bytes Data
 
