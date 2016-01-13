@@ -31,12 +31,12 @@ gfx_draw_pixel(x, y, color)
 
 gfx_draw_h_line(x, y, w, color)
 
-gfx_draw_v_line(word in x, word in y, word in h, word in color) is
+gfx_draw_v_line(x, y, h, color)
 
-gfx_fill_rect(word in x, word in y, word in w, word in h, word in color) is
+gfx_fill_rect(x, y, w, h, color)
 
-gfx_draw_line(word in x0, word in y0, word in x1, word in y1, word in color) is
+gfx_draw_line(x0, y0, x1, y1, color)
 
-gfx_draw_string(word in x, word in y, word in foreground, word in background, dword in font[], byte in str[])
+gfx_draw_string(x, y, foreground, background, font, str)
 
 
